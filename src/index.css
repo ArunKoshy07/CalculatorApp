@@ -1,0 +1,44 @@
+:root {
+  --wood-dark: #3e2723;
+  --wood-medium: #5d4037;
+  --wood-light: #8d6e63;
+  --brass: #c5a059;
+  --brass-dark: #8c6f36;
+  --display-bg: #9ea7aa; /* greenish grey LCD like or paper */
+  --text-dark: #212121;
+  --shadow-color: rgba(0, 0, 0, 0.6);
+  --button-bg: #d7ccc8;
+  --button-hover: #efebe9;
+  --button-active: #a1887f;
+  --accent-color: #bf360c; /* Deep orange/red for C/AC */
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #1a1a1a;
+  background-image: 
+    radial-gradient(#292929 15%, transparent 16%),
+    radial-gradient(#292929 15%, transparent 16%);
+  background-size: 60px 60px;
+  background-position: 0 0, 30px 30px;
+  color: var(--text-dark);
+  font-family: 'Courier New', Courier, monospace;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  border: none;
+  outline: none;
+  font-family: inherit;
+  cursor: pointer;
+  user-select: none;
+}

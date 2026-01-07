@@ -1,0 +1,72 @@
+.rustic-calculator {
+    width: 320px;
+    background-color: var(--wood-medium);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.5),
+        inset 0 0 0 2px rgba(255, 255, 255, 0.1),
+        inset 0 0 30px rgba(0, 0, 0, 0.5);
+    position: relative;
+    /* Wood texture effect using gradients */
+    background-image:
+        active-bg,
+        /* Should be a texture really, but gradient works */
+        repeating-linear-gradient(45deg,
+            transparent,
+            transparent 10px,
+            rgba(0, 0, 0, 0.05) 10px,
+            rgba(0, 0, 0, 0.05) 20px);
+    border: 4px solid var(--wood-dark);
+}
+
+.screw {
+    width: 15px;
+    height: 15px;
+    background: radial-gradient(circle at 30% 30%, var(--brass), var(--brass-dark));
+    border-radius: 50%;
+    position: absolute;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.screw::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+    width: 80%;
+    height: 2px;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.screw::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 80%;
+    height: 2px;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.top-left {
+    top: 10px;
+    left: 10px;
+}
+
+.top-right {
+    top: 10px;
+    right: 10px;
+}
+
+.bottom-left {
+    bottom: 10px;
+    left: 10px;
+}
+
+.bottom-right {
+    bottom: 10px;
+    right: 10px;
+}

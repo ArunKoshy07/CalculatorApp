@@ -1,0 +1,37 @@
+.rustic-btn {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--wood-dark);
+    background-color: var(--button-bg);
+    border-radius: 8px;
+    box-shadow:
+        0 4px 0 var(--wood-medium),
+        0 5px 5px rgba(0, 0, 0, 0.3);
+    transition: all 0.1s ease;
+    padding: 15px;
+    margin: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.rustic-btn:active {
+    transform: translateY(4px);
+    box-shadow:
+        0 0 0 var(--wood-medium),
+        inset 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.rustic-btn.accent {
+    background-color: var(--accent-color);
+    color: #fff;
+    box-shadow:
+        0 4px 0 #8b2505,
+        0 5px 5px rgba(0, 0, 0, 0.3);
+}
+
+.rustic-btn.accent:active {
+    box-shadow: 0 0 0 #8b2505;
+}
+
+.rustic-btn.wide {
+    grid-column: span 2;
+}
